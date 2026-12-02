@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional résumé of Shreya K U, MBA candidate and Computer Science graduate.">
+<title>Shreya K U | Résumé</title>
+<style>
+  :root {
+    --ink: #17243a;
+    --muted: #5d6b80;
+    --accent: #176b68;
+    --accent-light: #e8f3f1;
+    --line: #dce4eb;
+    --paper: #ffffff;
+    --bg: #eef2f5;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.58;
+  }
+  .toolbar {
+    max-width: 980px;
+    margin: 22px auto 12px;
+    padding: 0 24px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .print-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 17px;
+    background: var(--accent);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .print-button:hover { background: #105653; }
+  .resume {
+    max-width: 980px;
+    margin: 0 auto 36px;
+    background: var(--paper);
+    box-shadow: 0 12px 38px rgba(24, 42, 62, .10);
+  }
+  header {
+    padding: 42px 54px 34px;
+    color: white;
+    background: #172b40;
+    border-bottom: 5px solid var(--accent);
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(30px, 5vw, 40px);
+    letter-spacing: .045em;
+    line-height: 1.15;
+  }
+  .headline {
+    margin: 0 0 17px;
+    color: #c9d9e3;
+    font-size: 15px;
+    letter-spacing: .02em;
+  }
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    color: #e8eff4;
+    font-size: 13px;
+  }
+  .contact a { color: #ffffff; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  main { padding: 34px 54px 44px; }
+  section { margin: 0 0 27px; }
+  h2 {
+    margin: 0 0 14px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 15px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  p { margin: 0 0 9px; }
+  .summary { color: #34445a; max-width: 820px; }
+  .competencies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background: var(--accent-light);
+    color: #175653;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .entry { margin: 0 0 19px; break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  h3 {
+    margin: 0;
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .date {
+    flex: 0 0 auto;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .subline {
+    margin: 3px 0 7px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  ul { margin: 7px 0 0; padding-left: 19px; }
+  li { margin: 3px 0; padding-left: 2px; }
+  .project-tools {
+    margin: 3px 0 5px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .skills-list { display: grid; gap: 8px; }
+  .skill-row { display: grid; grid-template-columns: 170px 1fr; gap: 12px; }
+  .skill-label { font-weight: 700; color: #34445a; }
+  .education .entry { margin-bottom: 12px; }
+  .award {
+    padding: 12px 15px;
+    border-left: 3px solid var(--accent);
+    background: #f5f8fa;
+  }
+  .additional { color: #34445a; }
+  footer {
+    padding: 14px 54px 20px;
+    border-top: 1px solid var(--line);
+    color: #7b8795;
+    font-size: 11px;
+    text-align: center;
+  }
+  @media (max-width: 640px) {
+    .toolbar { margin-top: 12px; padding: 0 12px; }
+    .resume { margin: 0 10px 20px; }
+    header { padding: 30px 24px 25px; }
+    main { padding: 27px 24px 32px; }
+    footer { padding: 14px 24px 18px; }
+    .entry-top { display: block; }
+    .date { display: block; margin-top: 2px; }
+    .skill-row { grid-template-columns: 1fr; gap: 1px; }
+  }
+  @media print {
+    @page { size: A4; margin: 13mm 12mm; }
+    body { background: #fff; font-size: 10pt; line-height: 1.42; }
+    .toolbar { display: none !important; }
+    .resume { max-width: none; margin: 0; box-shadow: none; }
+    header {
+      padding: 22px 28px 18px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    h1 { font-size: 25pt; }
+    main { padding: 20px 28px 24px; }
+    section { margin-bottom: 17px; }
+    h2 { font-size: 10pt; margin-bottom: 9px; }
+    h3 { font-size: 11pt; }
+    .entry { margin-bottom: 12px; }
+    .tag, .award {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a { color: inherit; text-decoration: none; }
+    footer { padding: 8px 28px 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="resume">
+    <header>
+      <h1>SHREYA K U</h1>
+      <p class="headline">MBA Candidate | Computer Science Graduate</p>
+      <div class="contact">
+        <a href="mailto:Shreyaku413@gmail.com">Shreyaku413@gmail.com</a>
+        <span>Shimoga, Karnataka</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Professional Summary</h2>
+        <p class="summary">
+          Computer Science graduate currently pursuing an MBA, seeking an internship to apply technical,
+          analytical, and problem-solving skills in a dynamic organization. Skilled in Python, HTML5, CSS3,
+          SQL, MySQL, Machine Learning, and Computer Vision, with hands-on experience in AI and web
+          development projects. Eager to contribute to innovative solutions, collaborate with cross-functional
+          teams, and expand technical and business expertise.
+        </p>
+      </section>
+
+      <section>
+        <h2>Core Competencies</h2>
+        <div class="competencies">
+          <span class="tag">AI &amp; Machine Learning</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">OCR &amp; Image Processing</span>
+          <span class="tag">Frontend Web Development</span>
+          <span class="tag">Dataset Annotation</span>
+          <span class="tag">Python Scripting</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Analytical Skills</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Work Experience &amp; Internships</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Resolute AI Software Pvt Limited — AI Engineer Intern</h3>
+            <span class="date">Feb 2025 – Jun 2025</span>
+          </div>
+          <p class="subline">Remote</p>
+          <ul>
+            <li>Contributed to the AI-powered Permit to Work (PTW) Automation project for industrial safety and compliance.</li>
+            <li>Performed dataset annotation and labeling using LabelImg to prepare high-quality training data for YOLO object detection models.</li>
+            <li>Gained hands-on experience with YOLO model training, dataset preparation, and model evaluation.</li>
+            <li>Implemented Optical Character Recognition (OCR) using PaddleOCR for text extraction from images and permit-related documents.</li>
+            <li>Built Streamlit applications for image processing and AI models.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Ekatva Innovations — Web Development Intern (ReactJS)</h3>
+            <span class="date">Feb 2025 – May 2025</span>
+          </div>
+          <p class="subline">Shimoga, Karnataka</p>
+          <ul>
+            <li>Gained hands-on experience developing web pages using React.js, JavaScript, HTML5, and CSS3.</li>
+            <li>Worked on basic React components and assisted in creating user interface elements.</li>
+            <li>Improved understanding of frontend development concepts, responsive design, and React fundamentals.</li>
+            <li>Contributed to the “Blindness Free Shimoga” web application by supporting frontend development tasks.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-top">
+            <h3>IBM SkillsBuild — Cyber Security Intern</h3>
+            <span class="date">Oct 2023 – Nov 2023</span>
+          </div>
+          <p class="subline">Remote</p>
+          <ul>
+            <li>Conducted a steganography project, embedding and extracting hidden data within image files.</li>
+            <li>Developed Python scripts to automate detection of hidden information in digital media, reducing analysis time by 40%.</li>
+            <li>Assisted in creating reports on vulnerabilities and security threats to support mitigation strategies.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="entry">
+          <h3>House Price Prediction using Machine Learning</h3>
+          <p class="project-tools">Python · Scikit-learn · Pandas · NumPy · Matplotlib</p>
+          <p>Built a machine learning model to predict house prices using historical housing data, improving prediction accuracy through data preprocessing and regression algorithms.</p>
+        </div>
+        <div class="entry">
+          <h3>Hospital Appointment Management System</h3>
+          <p class="project-tools">HTML5 · CSS3 · JavaScript · MySQL · Python</p>
+          <p>Built a user-friendly platform for patients to book appointments and for admins to manage schedules, reducing manual errors and improving patient experience.</p>
+        </div>
+        <div class="entry">
+          <h3>Steganography Tool (Data Hiding in Images)</h3>
+          <p class="project-tools">Python · PIL · LSB Technique</p>
+          <p>Developed a Python application to securely hide and extract text messages within image files without affecting image quality.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="education">
+          <div class="entry">
+            <div class="entry-top">
+              <h3>MBA (Pursuing) — Jawaharlal Nehru National College of Engineering (JNNCE), Shimoga</h3>
+              <span class="date">2027 (Expected)</span>
+            </div>
+          </div>
+          <div class="entry">
+            <div class="entry-top">
+              <h3>B.E., Computer Science — Jawaharlal Nehru National College of Engineering (JNNCE), Shimoga</h3>
+              <span class="date">2025</span>
+            </div>
+            <p class="subline">CGPA: 7.92</p>
+          </div>
+          <div class="entry">
+            <div class="entry-top">
+              <h3>PU (Science) — MDF INDP PU Science and Commerce College, Sagar</h3>
+              <span class="date">2021</span>
+            </div>
+            <p class="subline">State Board · 80%</p>
+          </div>
+          <div class="entry">
+            <div class="entry-top">
+              <h3>SSLC — MGN Pai High School, Sagar</h3>
+              <span class="date">2019</span>
+            </div>
+            <p class="subline">State Board · 80%</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-list">
+          <div class="skill-row"><span class="skill-label">Programming Languages</span><span>Python, JavaScript, SQL (Basics)</span></div>
+          <div class="skill-row"><span class="skill-label">Web Technologies</span><span>HTML5, CSS3, React.js</span></div>
+          <div class="skill-row"><span class="skill-label">Frameworks &amp; Tools</span><span>Django, Streamlit, GitHub, MySQL</span></div>
+          <div class="skill-row"><span class="skill-label">AI &amp; Data Science</span><span>Machine Learning Basics, NumPy, Pandas, OpenCV, PaddleOCR, LabelImg</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Achievements</h2>
+        <p class="award">Received the Best Performer Award in the Tech Mahindra Employability Skills Programme for outstanding performance.</p>
+      </section>
+
+      <section>
+        <h2>Additional Information</h2>
+        <p class="additional"><strong>Languages:</strong> English, Kannada</p>
+      </section>
+    </main>
+
+    <footer>Shreya K U · Professional Résumé</footer>
+  </article>
+</body>
+</html>
